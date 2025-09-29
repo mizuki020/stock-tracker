@@ -1,0 +1,60 @@
+[
+  {
+    "id": "record_001",
+    "date": "2025-09-29",
+    "symbol": "AAPL",
+    "company_name": "Apple Inc.",
+    "chart_image_path": "data/images/AAPL_2025-09-29.png",
+    "analysis_text": "本日のApple株は、RSIが買われすぎを示しており、MACDもデッドクロス寸前。短期的な調整局面に入ると予想し、終値は前日比マイナスを予想する。市場全体のセンチメントも弱気に転じており、テクニカル指標と合致している。",
+    "prediction_type": "direction",
+    "predicted_value": "up",
+    "actual_value": "up",
+    "error": 0,
+    "result": "win",
+    "tags": ["テクニカル分析", "RSI", "MACD"]
+  },
+  {
+    "id": "record_002",
+    "date": "2025-09-28",
+    "symbol": "TSLA",
+    "company_name": "Tesla Inc.",
+    "chart_image_path": "data/images/TSLA_2025-09-28.png",
+    "analysis_text": "Tesla株は、移動平均線を下回り、出来高も減少傾向。電気自動車市場の競争激化により、短期的には下降トレンドが続くと予想。ただし、長期的なファンダメンタルズは依然として強固。",
+    "prediction_type": "direction",
+    "predicted_value": "down",
+    "actual_value": "up",
+    "error": 0,
+    "result": "lose",
+    "tags": ["テクニカル分析", "移動平均線", "出来高"]
+  },
+  {
+    "id": "record_003",
+    "date": "2025-09-27",
+    "symbol": "NVDA",
+    "company_name": "NVIDIA Corporation",
+    "chart_image_path": "data/images/NVDA_2025-09-27.png",
+    "analysis_text": "NVIDIA株は、AI関連の好材料により上昇トレンドを継続。RSIは高水準だが、まだ買われすぎ圏には達していない。短期的には更なる上昇を予想するが、利確売りには注意が必要。",
+    "prediction_type": "direction",
+    "predicted_value": "up",
+    "actual_value": "up",
+    "error": 0,
+    "result": "win",
+    "tags": ["ファンダメンタル分析", "AI関連", "RSI"]
+  },
+  {
+    "id": "record_004",
+    "date": "2025-09-28",
+    "symbol": "9983",
+    "company_name": "ファーストリテイリング",
+    "chart_image_path": "data/images/9983_2025-09-28.png",
+    "analysis_text": "ファーストリテイリングは、日経平均の寄与度が高く、市場全体の動向に影響を受けやすい。本日は市場全体が軟調なため、連れ安を予想。ただし、海外事業の好調は継続しており、下値は限定的か。",
+    "prediction_type": "direction",
+    "predicted_value": "down",
+    "actual_value": "down",
+    "error": 0,
+    "result": "win",
+    "tags": ["市場分析", "日経平均", "ファンダメンタル分析"]
+  }
+]
+
+
